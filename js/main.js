@@ -143,7 +143,7 @@ function initCounters() {
 function renderHero() {
   const arches = $('#hero-arches');
   if (arches) {
-    const pick = ['al-khair-shawarma', 'al-noor-garments', 'al-madina-furniture', 'mz-photography'].map(getBusinessById);
+    const pick = ['al-khair-shawarma', 'flavor-bazzar', 'butt-brothers-electric-store', 'jameel-electronics-store'].map(getBusinessById);
     arches.innerHTML = pick.map((b, i) => `<a class="arch" style="${accentStyle(b.accentColor)}" href="${esc(asset(b.url))}" aria-label="${esc(b.name)}"><img src="${esc(asset(b.coverImage))}" alt="" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async" /><span>${esc(b.name)}</span></a>`).join('');
   }
   const track = $('#marquee-track');

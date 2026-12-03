@@ -24,10 +24,6 @@ export const CATEGORY_FILTERS = [
     "label": "Food & Grocery"
   },
   {
-    "key": "lifestyle",
-    "label": "Fashion & Beauty"
-  },
-  {
     "key": "home",
     "label": "Home & Electronics"
   },
@@ -74,7 +70,7 @@ export const BUSINESSES = [
   {
     "id": "al-khair-shawarma",
     "slug": "al-khair-shawarma",
-    "logo": "assets/icons/al-khair-shawarma-logo.svg",
+    "logo": "assets/icons/al-khair-shawarma-logo.jpg",
     "url": "businesses/al-khair-shawarma.html",
     "filterGroup": "food",
     "accentColor": "#E4381F",
@@ -120,421 +116,95 @@ export const BUSINESSES = [
     ]
   },
   {
-    "id": "madina-bakers",
-    "slug": "madina-bakers",
-    "logo": "assets/icons/madina-bakers-logo.svg",
-    "url": "businesses/madina-bakers.html",
+    "id": "flavor-bazzar",
+    "slug": "flavor-bazzar",
+    "logo": "assets/icons/flavor-bazzar-logo.png",
+    "url": "businesses/flavor-bazzar.html",
     "filterGroup": "food",
-    "accentColor": "#F2A100",
-    "name": "Madina Bakers",
-    "category": "Bakery",
-    "shortDesc": "Warm morning breads, almond tea biscuits, puff pastries, and custom celebration cakes baked daily.",
-    "location": "Multan Road, near Committee Chowk, Muzaffargarh",
-    "hours": "Daily · 7:00 AM – 11:00 PM",
-    "specialty": "Badam Tea Biscuits & Custom Celebration Cakes",
+    "accentColor": "#B0121A",
+    "name": "Flavor Bazzar",
+    "category": "Fast Food",
+    "shortDesc": "Pizza, zinger and beef burgers, paratha rolls, pasta, broast and family platters served late at Mall of Muzaffargarh.",
+    "location": "Mall of Muzaffargarh, opposite Total Pump, Alipur Road, Muzaffargarh",
+    "hours": "Daily · 12:00 PM – 2:00 AM",
+    "specialty": "Chicago-Style Pizza, Zinger Burgers & Paratha Rolls",
     "about": [
-      "Madina Bakers starts its ovens before sunrise on Multan Road, filling display shelves with golden puff patties, braided milk loaves, almond biscuits, and layered sponge cakes.",
-      "Whether families need morning breakfast essentials or custom-decorated cakes for weddings and birthdays, every batch emphasizes pure butter, cardamom, and reliable freshness."
+      "Flavor Bazzar is the late-night fast-food stop at Mall of Muzaffargarh on Alipur Road, serving students, friends and families until 2:00 AM.",
+      "The menu spans Chicago-style and stuffed-crust pizza, zinger and beef burgers, paratha rolls, pasta, broast and sizzling platters, with single combos, double deals and family feasts. Orders are placed in one WhatsApp message for pickup, with free delivery on Rs. 1,000+ within 3 km."
     ],
-    "coverImage": "assets/images/madina-bakers-cover.jpg",
-    "coverAlt": "Warm wooden bakery shelves stocked with almond biscuits, puff pastries, and cakes",
+    "coverImage": "assets/images/flavor-bazzar-cover.jpg",
+    "coverAlt": "Crispy zinger burger and chicken tikka pizza on a rustic wooden table",
     "gallery": [
       {
-        "src": "assets/images/madina-bakers-cover.jpg",
-        "alt": "Freshly baked bakery display with breads and badam biscuits",
-        "caption": "Daily Fresh Breads, Puff Pastries & Almond Biscuits"
+        "src": "assets/images/flavor-bazzar-cover.jpg",
+        "alt": "Zinger burger with melted cheese beside a chicken tikka pizza",
+        "caption": "Signature Zinger Burger & Chicken Tikka Pizza"
       },
       {
-        "src": "assets/images/madina-bakers-work.jpg",
-        "alt": "Pistachio cream celebration cake alongside flaky croissants",
-        "caption": "Pistachio Cream Cakes & Tea-Time Pastries"
+        "src": "assets/images/flavor-bazzar-pizza.jpg",
+        "alt": "Overhead view of a chicken tikka pizza with peppers and onions",
+        "caption": "Chicken Tikka Pizza, Baked Fresh to Order"
+      },
+      {
+        "src": "assets/images/flavor-bazzar-broast.jpg",
+        "alt": "Crispy broast chicken pieces with fries, bun and dip sauce",
+        "caption": "Crispy Broast Basket with Fries & Dip"
+      },
+      {
+        "src": "assets/images/flavor-bazzar-rolls.jpg",
+        "alt": "Paratha rolls stuffed with grilled chicken and salad on a plate",
+        "caption": "Paratha Rolls & Arabic Grill Wraps"
       }
     ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Madina%20Bakers%2C%20I%20would%20like%20to%20inquire%20about%20a%20cake%20order.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
+    "whatsapp": "https://wa.me/923260861111?text=Assalam-o-Alaikum%20Flavor%20Bazzar%2C%20I%20would%20like%20to%20place%20an%20order.",
+    "phoneDisplay": "+92 326-0861111",
     "reviews": [
       {
-        "author": "Ayesha Siddiqui",
-        "text": "Ordered a pistachio birthday cake two days ahead—light sponge, balanced sweetness, and neat lettering."
+        "author": "Haris Nadeem",
+        "text": "The zinger burger was properly crispy and the tikka pizza arrived hot even on a late-night delivery."
       },
       {
-        "author": "Zafar Iqbal",
-        "text": "Their warm badam biscuits and evening chicken patties are a staple whenever guests visit home."
+        "author": "Momina Iftikhar",
+        "text": "Ordered the family feast for a small get-together—rolls, broast and fries all came packed neatly with dips."
       },
       {
-        "author": "Nadia Mahmood",
-        "text": "Clean packaging and polite counter staff even during busy weekend hours."
+        "author": "Zohaib Anwar",
+        "text": "Open till 2 AM, which is a lifesaver after university. Placing the order on WhatsApp took a minute."
       }
     ]
   },
   {
-    "id": "al-noor-garments",
-    "slug": "al-noor-garments",
-    "logo": "assets/icons/al-noor-garments-logo.svg",
-    "url": "businesses/al-noor-garments.html",
-    "filterGroup": "lifestyle",
-    "accentColor": "#D6246E",
-    "name": "Al-Noor Garments",
-    "category": "Clothing",
-    "shortDesc": "Stitched menswear kurtas, embroidered seasonal lawn and khaddar collections, and tailored family wear.",
-    "location": "Railway Road, Main Bazar, Muzaffargarh",
-    "hours": "Mon – Sun · 10:00 AM – 10:00 PM (Fri Break 1–2:30 PM)",
-    "specialty": "Stitched Cotton Kurta & Seasonal Embroidered Suits",
-    "about": [
-      "Situated in the heart of Railway Road Bazar, Al-Noor Garments curates breathable summer cottons, embroidered festive wear, and durable winter khaddar for men, women, and children.",
-      "Focused on neat stitching finishes and honest fabric quality, the shop makes seasonal shopping straightforward for Muzaffargarh families preparing for Eid, weddings, and daily wear."
-    ],
-    "coverImage": "assets/images/al-noor-garments-cover.jpg",
-    "coverAlt": "Stitched Pakistani embroidered kurtas and menswear hanging neatly in a sunlit boutique",
-    "gallery": [
-      {
-        "src": "assets/images/al-noor-garments-cover.jpg",
-        "alt": "Ready-to-wear embroidered kurtas and men’s cotton shalwar kameez rack",
-        "caption": "Ready-to-Wear Festive & Everyday Collection"
-      },
-      {
-        "src": "assets/images/al-noor-garments-work.jpg",
-        "alt": "Folded stacks of green, gold, and ivory khaddar and cotton fabrics",
-        "caption": "Handpicked Seasonal Khaddar & Fine Cotton Fabrics"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Al-Noor%20Garments%2C%20I%20would%20like%20to%20ask%20about%20available%20sizes.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Farhan Gillani",
-        "text": "Bought two cotton kurtas for Eid—fabric stayed crisp after washing and the collar stitching is very neat."
-      },
-      {
-        "author": "Hina Yasir",
-        "text": "Well-organized racks by size and season, so finding matching family outfits did not take hours."
-      },
-      {
-        "author": "Kamran Malik",
-        "text": "Fair fixed-price approach with courteous guidance on fabric weight for South Punjab summers."
-      }
-    ]
-  },
-  {
-    "id": "royal-beauty-salon",
-    "slug": "royal-beauty-salon",
-    "logo": "assets/icons/royal-beauty-salon-logo.svg",
-    "url": "businesses/royal-beauty-salon.html",
-    "filterGroup": "lifestyle",
-    "accentColor": "#8E2BB0",
-    "name": "Royal Beauty Salon",
-    "category": "Beauty",
-    "shortDesc": "Bridal makeup, botanical skincare facials, and modern hair styling in a calm private studio.",
-    "location": "Model Town, Street 2, Muzaffargarh",
-    "hours": "Tue – Sun · 11:00 AM – 8:00 PM",
-    "specialty": "Soft-Glam Bridal Makeup & Hydrating Skin Care",
-    "about": [
-      "Royal Beauty Salon offers a serene, appointment-friendly studio in Model Town designed for comfort, privacy, and attentive personal care.",
-      "From signature nikah and walima bridal looks to nourishing hair treatments and gentle facials, every service uses dermatologically tested products tailored to local climate needs."
-    ],
-    "coverImage": "assets/images/royal-beauty-salon-cover.jpg",
-    "coverAlt": "Calm sunlit beauty salon interior with brass arched mirrors and styling chairs",
-    "gallery": [
-      {
-        "src": "assets/images/royal-beauty-salon-cover.jpg",
-        "alt": "Modern arched mirrors and private styling stations inside Royal Beauty Salon",
-        "caption": "Calm Styling Stations & Private Consultation Lounge"
-      },
-      {
-        "src": "assets/images/royal-beauty-salon-work.jpg",
-        "alt": "Makeup brushes, skincare serums, and neutral palettes on a marble counter",
-        "caption": "Curated Bridal Cosmetics & Botanical Skincare"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Royal%20Beauty%20Salon%2C%20I%20would%20like%20to%20check%20appointment%20availability.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Maham Fatima",
-        "text": "Booked my sister’s nikah look—natural skin finish without heavy caking, and the appointment started right on time."
-      },
-      {
-        "author": "Zainab Waheed",
-        "text": "Very hygienic tools and calm atmosphere. Their soothing facial left my skin refreshed for days."
-      },
-      {
-        "author": "Rida Bukhari",
-        "text": "Appreciated the consultation beforehand so hair styling matched the dupatta setting properly."
-      }
-    ]
-  },
-  {
-    "id": "rehman-electronics",
-    "slug": "rehman-electronics",
-    "logo": "assets/icons/rehman-electronics-logo.svg",
-    "url": "businesses/rehman-electronics.html",
-    "filterGroup": "home",
-    "accentColor": "#1565D8",
-    "name": "Rehman Electronics",
-    "category": "Electronics",
-    "shortDesc": "Solar hybrid inverters, smart LED TVs, energy-efficient home appliances, and genuine warranty support.",
-    "location": "Thermal Colony Road, near Chowk Sarwar Shaheed Link, Muzaffargarh",
-    "hours": "Mon – Sat · 9:30 AM – 9:30 PM",
-    "specialty": "Solar Hybrid Inverters & Inverter Air Conditioners",
-    "about": [
-      "Rehman Electronics helps households and offices across Muzaffargarh choose dependable appliances built for high summer temperatures and voltage stability.",
-      "From hybrid solar inverters and lithium backup systems to smart televisions and refrigerators, customers receive clear specification guidance and official brand warranty documentation."
-    ],
-    "coverImage": "assets/images/rehman-electronics-cover.jpg",
-    "coverAlt": "Bright electronics showroom displaying smart LED TVs, laptops, and solar inverters",
-    "gallery": [
-      {
-        "src": "assets/images/rehman-electronics-cover.jpg",
-        "alt": "Modern electronics retail floor with televisions and solar units",
-        "caption": "Smart Display & Home Appliance Showroom"
-      },
-      {
-        "src": "assets/images/rehman-electronics-work.jpg",
-        "alt": "Solar hybrid inverter and home audio setup on display",
-        "caption": "Hybrid Solar Inverter & Audio Solutions"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Rehman%20Electronics%2C%20I%20would%20like%20to%20ask%20for%20solar%20inverter%20details.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Engr. Salman Qureshi",
-        "text": "They calculated our exact home load before suggesting a 5kW hybrid inverter—no unnecessary upselling."
-      },
-      {
-        "author": "Nadeem Akram",
-        "text": "Received sealed company warranty cards and prompt home delivery the very same afternoon."
-      },
-      {
-        "author": "Faisal Abbas",
-        "text": "Knowledgeable staff who explain energy star ratings and inverter power consumption clearly."
-      }
-    ]
-  },
-  {
-    "id": "the-smart-academy",
-    "slug": "the-smart-academy",
-    "logo": "assets/icons/the-smart-academy-logo.svg",
-    "url": "businesses/the-smart-academy.html",
-    "filterGroup": "services",
-    "accentColor": "#0B8F8A",
-    "name": "The Smart Academy",
-    "category": "Education",
-    "shortDesc": "Concept-focused Matric, FSc, and foundational digital skills coaching with small-batch mentorship.",
-    "location": "College Road, opposite District Public School, Muzaffargarh",
-    "hours": "Mon – Sat · 2:00 PM – 8:30 PM",
-    "specialty": "Science Board Preparation & Practical IT Literacy",
-    "about": [
-      "The Smart Academy provides structured afternoon and evening coaching on College Road, emphasizing conceptual understanding over rote memorization for Matric and Intermediate students.",
-      "Alongside science and mathematics test series, the academy hosts weekend workshops in spoken English, presentation confidence, and foundational computer literacy."
-    ],
-    "coverImage": "assets/images/the-smart-academy-cover.jpg",
-    "coverAlt": "Sunlit modern classroom with clean oak desks, textbooks, and glass whiteboard",
-    "gallery": [
-      {
-        "src": "assets/images/the-smart-academy-cover.jpg",
-        "alt": "Interactive small-batch classroom lecture session",
-        "caption": "Small-Batch Concept Coaching Classroom"
-      },
-      {
-        "src": "assets/images/the-smart-academy-work.jpg",
-        "alt": "Quiet study library desk with science and computer science books",
-        "caption": "Guided Reference Library & Weekly Test Prep"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20The%20Smart%20Academy%2C%20I%20would%20like%20information%20about%20admissions%20and%20timings.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Prof. Tariq Mahmood (Parent)",
-        "text": "Weekly progress reports kept us informed, and my son gained real confidence in Physics numericals."
-      },
-      {
-        "author": "Amna Rasheed",
-        "text": "Small class size meant every student could ask questions without hesitation."
-      },
-      {
-        "author": "Usama Javed",
-        "text": "The weekend computer basics module helped me build strong habits before starting college."
-      }
-    ]
-  },
-  {
-    "id": "al-madina-furniture",
-    "slug": "al-madina-furniture",
-    "logo": "assets/icons/al-madina-furniture-logo.svg",
-    "url": "businesses/al-madina-furniture.html",
-    "filterGroup": "home",
-    "accentColor": "#C4501B",
-    "name": "Al-Madina Furniture",
-    "category": "Furniture",
-    "shortDesc": "Handcrafted solid sheesham wood bedroom sets, carved dining tables, and custom living room sofas.",
-    "location": "Dera Ghazi Khan Road, near Bypass Chowk, Muzaffargarh",
-    "hours": "Mon – Sun · 10:00 AM – 9:00 PM",
-    "specialty": "Seasoned Sheesham Wood Bridal & Living Furniture",
-    "about": [
-      "Al-Madina Furniture blends traditional South Punjab woodworking craft with clean modern proportions using seasoned solid sheesham and walnut timber.",
-      "Customers can inspect raw timber joinery before polishing and customize upholstery fabrics, stain finishes, and dimensions to fit contemporary homes across Muzaffargarh."
-    ],
-    "coverImage": "assets/images/al-madina-furniture-cover.jpg",
-    "coverAlt": "Handcrafted solid sheesham wood sofa set and coffee table in a sunlit living room",
-    "gallery": [
-      {
-        "src": "assets/images/al-madina-furniture-cover.jpg",
-        "alt": "Carved wooden sofa set with linen cushions",
-        "caption": "Hand-Carved Solid Sheesham Living Room Set"
-      },
-      {
-        "src": "assets/images/al-madina-furniture-work.jpg",
-        "alt": "Polished walnut dining table with upholstered chairs in showroom",
-        "caption": "Custom Six-Seater Dining Table & Joinery Craft"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Al-Madina%20Furniture%2C%20I%20would%20like%20to%20inquire%20about%20custom%20furniture%20sets.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Chaudhry Aslam",
-        "text": "We inspected the seasoned sheesham frame in the workshop before polish—solid weight and smooth finishing."
-      },
-      {
-        "author": "Sadia Nawaz",
-        "text": "Matched our dining chairs with neutral linen upholstery and delivered safely without a single scratch."
-      },
-      {
-        "author": "Imran Haider",
-        "text": "Honest timeline estimates for custom bridal bedroom orders."
-      }
-    ]
-  },
-  {
-    "id": "mz-photography",
-    "slug": "mz-photography",
-    "logo": "assets/icons/mz-photography-logo.svg",
-    "url": "businesses/mz-photography.html",
-    "filterGroup": "services",
-    "accentColor": "#5B3DE0",
-    "name": "MZ Photography Studio",
-    "category": "Photography",
-    "shortDesc": "Wedding storytelling, studio portraits, event films, and commercial product photography.",
-    "location": "Sargodha Mor, Canal View Plaza, Muzaffargarh",
-    "hours": "Mon – Sun · 11:00 AM – 9:00 PM",
-    "specialty": "Editorial Wedding Coverage & Fine-Art Prints",
-    "about": [
-      "MZ Photography Studio pairs natural editorial storytelling with calibrated studio lighting at Canal View Plaza, capturing family milestones, portraits, and local brand visuals.",
-      "Every wedding and commercial assignment includes careful color grading, archival hardcover album printing, and timely digital gallery delivery."
-    ],
-    "coverImage": "assets/images/mz-photography-cover.jpg",
-    "coverAlt": "Photography studio setup with softbox lighting, DSLR on tripod, and framed portraits",
-    "gallery": [
-      {
-        "src": "assets/images/mz-photography-cover.jpg",
-        "alt": "Indoor portrait studio with neutral canvas backdrop and softbox",
-        "caption": "Calibrated Indoor Portrait & Product Studio"
-      },
-      {
-        "src": "assets/images/mz-photography-work.jpg",
-        "alt": "Mirrorless cameras, prime lenses, and printed wedding album spread",
-        "caption": "Full-Frame Optics & Hardcover Wedding Albums"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20MZ%20Photography%20Studio%2C%20I%20would%20like%20to%20ask%20about%20event%20packages.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Waqas Ahmad",
-        "text": "Calm and respectful crew during our family wedding events—the candid portraits felt genuine and timeless."
-      },
-      {
-        "author": "Dr. Maria Khalid",
-        "text": "Clean studio portrait session with fast turnaround for our clinic website team profiles."
-      },
-      {
-        "author": "Saad Humayun",
-        "text": "The printed matte album quality exceeded expectations—colors matched the digital proofs closely."
-      }
-    ]
-  },
-  {
-    "id": "usman-auto-workshop",
-    "slug": "usman-auto-workshop",
-    "logo": "assets/icons/usman-auto-workshop-logo.svg",
-    "url": "businesses/usman-auto-workshop.html",
-    "filterGroup": "services",
-    "accentColor": "#0E6B47",
-    "name": "Usman Auto Workshop",
-    "category": "Automotive",
-    "shortDesc": "Computerized EFI diagnostics, routine oil & brake servicing, AC repair, and suspension care.",
-    "location": "Khanpur Adda, near Shell Fuel Station, Muzaffargarh",
-    "hours": "Sat – Thu · 8:30 AM – 8:00 PM",
-    "specialty": "OBD-II Computer Diagnostics & Car AC Maintenance",
-    "about": [
-      "Usman Auto Workshop combines experienced mechanical hands with modern OBD-II diagnostic scanners so vehicle owners get accurate fault readings before any part is replaced.",
-      "From scheduled synthetic oil changes and brake pad inspections to highway AC performance checks, the workshop prioritizes transparent estimates and clean bay organization."
-    ],
-    "coverImage": "assets/images/usman-auto-workshop-cover.jpg",
-    "coverAlt": "Clean organized automotive service bay with car lift and mechanic inspecting engine",
-    "gallery": [
-      {
-        "src": "assets/images/usman-auto-workshop-cover.jpg",
-        "alt": "Modern hydraulic lift and tidy tool storage at Usman Auto Workshop",
-        "caption": "Organized Inspection Bay & Hydraulic Lift"
-      },
-      {
-        "src": "assets/images/usman-auto-workshop-work.jpg",
-        "alt": "OBD diagnostic scanner tablet and precision wrench set on service bench",
-        "caption": "Electronic Diagnostics & Precision Oil Service"
-      }
-    ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Usman%20Auto%20Workshop%2C%20I%20would%20like%20to%20book%20a%20car%20inspection.",
-    "phoneDisplay": "+92 3XX-XXXXXXX",
-    "reviews": [
-      {
-        "author": "Mian Jahangir",
-        "text": "Found a minor sensor fault via computer scan in 15 minutes instead of guessing—saved me unnecessary expenses."
-      },
-      {
-        "author": "Rizwan Haq",
-        "text": "Very clean workshop floor and they always return replaced old parts for transparency."
-      },
-      {
-        "author": "Kashif Mehmood",
-        "text": "Got car AC servicing done before peak June heat—cooling improved noticeably."
-      }
-    ]
-  },
-  {
-    "id": "fresh-mart",
-    "slug": "fresh-mart",
-    "logo": "assets/icons/fresh-mart-logo.svg",
-    "url": "businesses/fresh-mart.html",
+    "id": "almani-vegetable-shop",
+    "slug": "almani-vegetable-shop",
+    "logo": "assets/icons/almani-vegetable-shop-logo.svg",
+    "url": "businesses/almani-vegetable-shop.html",
     "filterGroup": "food",
     "accentColor": "#43A81F",
-    "name": "Fresh Mart",
+    "name": "Almani Vegetable Shop",
     "category": "Grocery",
-    "shortDesc": "Farm-fresh Muzaffargarh seasonal fruits, crisp vegetables, dairy, and organized household pantry staples.",
+    "shortDesc": "Farm-fresh seasonal vegetables, crisp greens, ripe fruit and daily kitchen essentials restocked every morning.",
     "location": "Shaheed Chowk, Multan Road, Muzaffargarh",
     "hours": "Daily · 8:00 AM – 11:00 PM",
-    "specialty": "Seasonal Orchard Mangoes & Daily Kitchen Essentials",
+    "specialty": "Seasonal Vegetables & Daily Kitchen Essentials",
     "about": [
-      "Fresh Mart brings orchard-fresh seasonal produce—including Muzaffargarh’s famous summer Chaunsa and Anwar Ratol mangoes—together with clean, clearly priced household groceries.",
+      "Almani Vegetable Shop brings orchard-fresh seasonal produce—including Muzaffargarh’s famous summer Chaunsa and Anwar Ratol mangoes—together with clean, clearly priced household groceries.",
       "Wide aisles, daily restocked vegetable crates, and whole-grain spice selections make daily and monthly grocery runs calm and dependable for local households."
     ],
-    "coverImage": "assets/images/fresh-mart-cover.jpg",
+    "coverImage": "assets/images/almani-vegetable-shop-cover.jpg",
     "coverAlt": "Clean grocery aisle stocked with Pakistani mangoes, green vegetables, and neatly shelved pantry goods",
     "gallery": [
       {
-        "src": "assets/images/fresh-mart-cover.jpg",
+        "src": "assets/images/almani-vegetable-shop-cover.jpg",
         "alt": "Fresh produce wooden crates with Chaunsa mangoes and stocked aisles",
         "caption": "Orchard-Fresh Seasonal Produce & Pantry Aisles"
       },
       {
-        "src": "assets/images/fresh-mart-work.jpg",
+        "src": "assets/images/almani-vegetable-shop-work.jpg",
         "alt": "Woven baskets of mangoes, tomatoes, chilies, whole grains, and spices",
         "caption": "Daily Restocked Vegetables, Grains & Whole Spices"
       }
     ],
-    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Fresh%20Mart%2C%20I%20would%20like%20to%20inquire%20about%20today%27s%20produce%20availability.",
+    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Almani%20Vegetable%20Shop%2C%20I%20would%20like%20to%20inquire%20about%20today%27s%20produce%20availability.",
     "phoneDisplay": "+92 3XX-XXXXXXX",
     "reviews": [
       {
@@ -548,6 +218,198 @@ export const BUSINESSES = [
       {
         "author": "Shoaib Akhtar",
         "text": "Fast billing counter and neat aisles—much easier than navigating crowded lanes for monthly groceries."
+      }
+    ]
+  },
+  {
+    "id": "butt-brothers-electric-store",
+    "slug": "butt-brothers-electric-store",
+    "logo": "assets/icons/but-brothers-logo.jpg",
+    "url": "businesses/butt-brothers-electric-store.html",
+    "filterGroup": "home",
+    "accentColor": "#0F5E54",
+    "name": "Butt Brothers Electric Store",
+    "category": "Electrical Supplies",
+    "shortDesc": "Electric cables, switch boards, pipes, wiring accessories and general electrical supplies for homes and workshops.",
+    "location": "Old Dhandra No. 2, Muzaffargarh",
+    "hours": "Mon – Sat · 9:00 AM – 9:00 PM",
+    "specialty": "GM Cables, Pipes & OPAL Switch Gear",
+    "about": [
+      "Butt Brothers Electric Store keeps Muzaffargarh homes, shops and workshops supplied with cables, conduits, switch boards and everyday electrical fittings.",
+      "The counter stocks trusted brands such as GM Cables & Pipes and OPAL switches in a wide range of sizes, with practical guidance on load requirements, wiring gauges and fittings for new construction or repair work."
+    ],
+    "coverImage": "assets/images/but-brothers-cover.jpg",
+    "coverAlt": "Butt Brothers Electric Store shopfront with GM Cables & Pipes signage",
+    "gallery": [
+      {
+        "src": "assets/images/but-brothers-cover.jpg",
+        "alt": "Storefront of Butt Brothers Electric Store displaying GM Cables and Pipes boards",
+        "caption": "GM Cables, Pipes & Opal Switches on Display"
+      },
+      {
+        "src": "assets/images/but-brothers-work.jpg",
+        "alt": "Butt Brothers Electric Store front with green Pakistan Cables awning on Old Dhandra Road",
+        "caption": "Butt Brothers Electric Store Front, Old Dhandra No. 2"
+      }
+    ],
+    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Butt%20Brothers%20Electric%20Store%2C%20I%20would%20like%20to%20inquire%20about%20cables%20and%20switches.",
+    "phoneDisplay": "+92 3XX-XXXXXXX",
+    "reviews": [
+      {
+        "author": "Asif Mehmood",
+        "text": "Found the exact cable gauge and breakers for our new wiring in one trip. Clear pricing and genuine brands."
+      },
+      {
+        "author": "Rashid Ali",
+        "text": "Staff explained the difference between the switch ranges and helped pick the right boards for our shop."
+      },
+      {
+        "author": "Naveed Anjum",
+        "text": "Reliable stock of GM pipes and fittings—much easier than hunting across the bazaar."
+      }
+    ]
+  },
+  {
+    "id": "safdar-hardware-store",
+    "slug": "safdar-hardware-store",
+    "logo": "",
+    "url": "businesses/safdar-hardware-store.html",
+    "filterGroup": "home",
+    "accentColor": "#C22A1B",
+    "name": "Safdar Hardware Store",
+    "category": "Hardware & Paints",
+    "shortDesc": "Household hardware, crockery, plastic ware, cleaning supplies and Berger paints for home and shop projects.",
+    "location": "Jhang Road, Muzaffargarh",
+    "hours": "Daily · 8:00 AM – 9:00 PM",
+    "specialty": "Berger Paints & Household Hardware",
+    "about": [
+      "Safdar Hardware Store is a neighbourhood general store stacked with the everyday hardware families reach for—buckets, brooms, ropes, plastic ware, crockery and cleaning supplies.",
+      "Inside, neatly shelved Berger paint cans cover interior and exterior finishes, while the counter team helps match shades, quantities and the right tools for small repairs and full renovation jobs."
+    ],
+    "coverImage": "assets/images/safdar-hardware-cover.jpg",
+    "coverAlt": "Safdar Hardware Store shop front stocked with buckets, brooms and household goods",
+    "gallery": [
+      {
+        "src": "assets/images/safdar-hardware-cover.jpg",
+        "alt": "Safdar Hardware Store entrance with hanging brooms, buckets and plastic ware",
+        "caption": "Household Hardware, Crockery & Cleaning Supplies"
+      },
+      {
+        "src": "assets/images/safdar-hardware-work.jpg",
+        "alt": "Shelves stacked with Berger paint cans in a range of colours and sizes",
+        "caption": "Berger Paints & Surface Coating Shelf"
+      }
+    ],
+    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Safdar%20Hardware%20Store%2C%20I%20would%20like%20to%20ask%20about%20paint%20and%20hardware%20availability.",
+    "phoneDisplay": "+92 3XX-XXXXXXX",
+    "reviews": [
+      {
+        "author": "Shahid Iqbal",
+        "text": "Picked up paint, brushes and buckets in one stop. The shade matching advice saved us a second trip."
+      },
+      {
+        "author": "Ayesha Noor",
+        "text": "Good range of kitchen plastic ware and cleaning items at fair prices."
+      },
+      {
+        "author": "Mudassar Hayat",
+        "text": "Store stays well stocked even in the evening and the owner knows exactly where everything is."
+      }
+    ]
+  },
+  {
+    "id": "jameel-electronics-store",
+    "slug": "jameel-electronics-store",
+    "logo": "",
+    "url": "businesses/jameel-electronics-store.html",
+    "filterGroup": "home",
+    "accentColor": "#1565D8",
+    "name": "Jameel Electronics Store",
+    "category": "Electronics",
+    "shortDesc": "Home appliances, electric fans, water pumps, cables, solar panels and daily-use electrical goods on Railway Road.",
+    "location": "Railway Road, Muzaffargarh",
+    "hours": "Mon – Sat · 9:30 AM – 9:00 PM",
+    "specialty": "Electric Fans, Water Pumps & Solar Panels",
+    "about": [
+      "Jameel Electronics Store on Railway Road carries the electrical goods Muzaffargarh households rely on: ceiling and pedestal fans, water pumps, energy savers, cables and small home appliances.",
+      "Shelves stay packed with switches, sockets, plugs and accessories, while the shop also displays solar panels and backup kits for families looking to manage load-shedding through the summer."
+    ],
+    "coverImage": "assets/images/jameel-electronics-cover.jpg",
+    "coverAlt": "Jameel Electronics storefront on Railway Road with solar panel and fan signage",
+    "gallery": [
+      {
+        "src": "assets/images/jameel-electronics-cover.jpg",
+        "alt": "Jameel Electronics shopfront with a large solar panel and appliance signboard",
+        "caption": "Railway Road Storefront & Solar Display"
+      },
+      {
+        "src": "assets/images/jameel-electronics-work.jpg",
+        "alt": "Interior shelves of Jameel Electronics filled with switches, cables and electrical accessories",
+        "caption": "Switches, Cables & Electrical Accessories In-Store"
+      }
+    ],
+    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Jameel%20Electronics%20Store%2C%20I%20would%20like%20to%20ask%20about%20fans%2C%20pumps%20and%20solar%20panels.",
+    "phoneDisplay": "+92 3XX-XXXXXXX",
+    "reviews": [
+      {
+        "author": "Imran Shah",
+        "text": "Bought a ceiling fan and water pump here—both sealed pieces, and the shop helped arrange delivery the same day."
+      },
+      {
+        "author": "Kashif Raza",
+        "text": "Handy for small electrical parts. They found the exact socket type I needed for an old wiring point."
+      },
+      {
+        "author": "Bilal Ahmad",
+        "text": "Good advice on a small solar backup kit for home lighting during load-shedding."
+      }
+    ]
+  },
+  {
+    "id": "friends-photostate",
+    "slug": "friends-photostate",
+    "logo": "",
+    "url": "businesses/friends-photostate.html",
+    "filterGroup": "services",
+    "accentColor": "#1E7F4F",
+    "name": "Friends Photostate",
+    "category": "Printing & Photocopy",
+    "shortDesc": "Photocopying, printing, composing, lamination, ID cards and bill-payment services at a quick neighbourhood centre.",
+    "location": "Main Bazar, Muzaffargarh",
+    "hours": "Mon – Sat · 9:00 AM – 9:30 PM",
+    "specialty": "Photocopy, Composing & Lamination",
+    "about": [
+      "Friends Photostate is a long-standing photostat and composing centre where students, shopkeepers and families get documents copied, printed and prepared in minutes.",
+      "The counter handles composing, lamination, ID-card work and utility bill payments, keeping queues short and turnaround quick for everyday paperwork in Muzaffargarh."
+    ],
+    "coverImage": "assets/images/friends-photostate-cover.jpg",
+    "coverAlt": "Friends Photostate shop front with green and blue signboards",
+    "gallery": [
+      {
+        "src": "assets/images/friends-photostate-cover.jpg",
+        "alt": "Friends Photostat and Composing Centre entrance with bilingual signboards",
+        "caption": "Photostat & Composing Centre Shopfront"
+      },
+      {
+        "src": "assets/images/friends-photostate-work.jpg",
+        "alt": "Interior counter and shelving at Friends Photostate printing centre",
+        "caption": "Printing, Composing & Counter Workstation"
+      }
+    ],
+    "whatsapp": "https://wa.me/923XXXXXXXXX?text=Assalam-o-Alaikum%20Friends%20Photostate%2C%20I%20would%20like%20to%20ask%20about%20printing%20and%20photocopy%20services.",
+    "phoneDisplay": "+92 3XX-XXXXXXX",
+    "reviews": [
+      {
+        "author": "Usman Tariq",
+        "text": "Got a stack of admissions documents copied and laminated in under ten minutes."
+      },
+      {
+        "author": "Sadia Riaz",
+        "text": "They fixed the alignment on my ID-card print without extra charges—quick and polite service."
+      },
+      {
+        "author": "Adeel Hussain",
+        "text": "Convenient for bill payment and composing at the same counter, which saves a lot of running around."
       }
     ]
   }
